@@ -1,0 +1,35 @@
+[
+  {
+    "type": "publish",
+    "topic": "image.submitted",
+    "event_id": "evt_replay_1042",
+    "timestamp": "2026-04-07T14:33:00Z",
+    "payload": {
+      "image_id": "img_1042",
+      "path": "images/street_1042.jpg",
+      "source": "camera_A"
+    }
+  },
+  {
+    "type": "publish",
+    "topic": "image.submitted",
+    "event_id": "evt_replay_1043",
+    "timestamp": "2026-04-07T14:34:00Z",
+    "payload": {
+      "image_id": "img_1043",
+      "path": "images/cat_costume_1043.jpg",
+      "source": "camera_B"
+    }
+  },
+  {
+    "type": "publish",
+    "topic": "image.submitted",
+    "event_id": "evt_replay_1044",
+    "timestamp": "2026-04-07T14:35:00Z",
+    "payload": {
+      "image_id": "img_1044",
+      "path": "images/hospital_1044.jpg",
+      "source": "camera_C"
+    }
+  }
+]
